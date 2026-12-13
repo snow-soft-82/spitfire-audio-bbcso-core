@@ -66,3 +66,4 @@ Check that the slot points to an installed sample set and that the key switch do
 Spitfire Audio and BBCSO are trademarks of their respective owners. This page is an unofficial quick-start reference and is not affiliated with or endorsed by Spitfire Audio or the BBC.
 
 <!-- m:8e84d53adf -->
+
